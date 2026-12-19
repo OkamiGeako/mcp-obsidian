@@ -3,3 +3,4 @@ Dependancies:
 [Cursor](https://cursor.com/)
 [Docker](https://www.docker.com/)
 [Obsidian](https://obsidian.md/)
+[IMPORTANT! This is likely Outdated and no promises it will work on the current versions.]
